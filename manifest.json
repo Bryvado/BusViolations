@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-08T17:07:58.674399+00:00",
+  "generated_at": "2026-12-08T22:26:43.789654+00:00",
   "no_sampling": true,
   "summary_granularity": "day",
   "trend_summary": "trend_summary.parquet",
@@ -299,11 +299,11 @@
       "month_name": "January",
       "violation_type": "Moving",
       "status": "ready",
-      "source_rows": 224357,
-      "analysis_rows": 224357,
-      "coordinate_rows": 223667,
+      "source_rows": 224358,
+      "analysis_rows": 224358,
+      "coordinate_rows": 223668,
       "path": "points/2025/01-moving.parquet",
-      "bytes": 823540
+      "bytes": 823553
     },
     {
       "year": 2025,
@@ -311,7 +311,7 @@
       "month_name": "January",
       "violation_type": "Parking",
       "status": "ready",
-      "source_rows": 63358,
+      "source_rows": 63359,
       "analysis_rows": 61585,
       "coordinate_rows": 61102,
       "path": "points/2025/01-parking.parquet",
@@ -491,11 +491,11 @@
       "month_name": "September",
       "violation_type": "Moving",
       "status": "ready",
-      "source_rows": 229698,
-      "analysis_rows": 228535,
-      "coordinate_rows": 227558,
+      "source_rows": 229699,
+      "analysis_rows": 228536,
+      "coordinate_rows": 227559,
       "path": "points/2025/09-moving.parquet",
-      "bytes": 831668
+      "bytes": 831694
     },
     {
       "year": 2025,
@@ -503,11 +503,11 @@
       "month_name": "September",
       "violation_type": "Parking",
       "status": "ready",
-      "source_rows": 96508,
-      "analysis_rows": 93595,
-      "coordinate_rows": 92908,
+      "source_rows": 96509,
+      "analysis_rows": 93596,
+      "coordinate_rows": 92909,
       "path": "points/2025/09-parking.parquet",
-      "bytes": 519859
+      "bytes": 519870
     },
     {
       "year": 2025,
@@ -599,11 +599,11 @@
       "month_name": "January",
       "violation_type": "Parking",
       "status": "ready",
-      "source_rows": 71372,
-      "analysis_rows": 69900,
-      "coordinate_rows": 69413,
+      "source_rows": 71373,
+      "analysis_rows": 69901,
+      "coordinate_rows": 69414,
       "path": "points/2026/01-parking.parquet",
-      "bytes": 402970
+      "bytes": 402974
     },
     {
       "year": 2026,
@@ -635,11 +635,11 @@
       "month_name": "March",
       "violation_type": "Moving",
       "status": "ready",
-      "source_rows": 233858,
-      "analysis_rows": 227764,
-      "coordinate_rows": 226990,
+      "source_rows": 233859,
+      "analysis_rows": 227765,
+      "coordinate_rows": 226991,
       "path": "points/2026/03-moving.parquet",
-      "bytes": 866890
+      "bytes": 866905
     },
     {
       "year": 2026,
@@ -659,11 +659,11 @@
       "month_name": "April",
       "violation_type": "Moving",
       "status": "ready",
-      "source_rows": 241109,
-      "analysis_rows": 232086,
-      "coordinate_rows": 231148,
+      "source_rows": 241111,
+      "analysis_rows": 232088,
+      "coordinate_rows": 231149,
       "path": "points/2026/04-moving.parquet",
-      "bytes": 876747
+      "bytes": 876766
     },
     {
       "year": 2026,
@@ -671,11 +671,11 @@
       "month_name": "April",
       "violation_type": "Parking",
       "status": "ready",
-      "source_rows": 112779,
-      "analysis_rows": 109181,
-      "coordinate_rows": 108275,
+      "source_rows": 112780,
+      "analysis_rows": 109182,
+      "coordinate_rows": 108276,
       "path": "points/2026/04-parking.parquet",
-      "bytes": 584807
+      "bytes": 584833
     },
     {
       "year": 2026,
@@ -683,11 +683,11 @@
       "month_name": "May",
       "violation_type": "Moving",
       "status": "ready",
-      "source_rows": 253576,
-      "analysis_rows": 241170,
-      "coordinate_rows": 240034,
+      "source_rows": 253577,
+      "analysis_rows": 241171,
+      "coordinate_rows": 240035,
       "path": "points/2026/05-moving.parquet",
-      "bytes": 917216
+      "bytes": 917257
     },
     {
       "year": 2026,
@@ -695,11 +695,11 @@
       "month_name": "May",
       "violation_type": "Parking",
       "status": "ready",
-      "source_rows": 100118,
-      "analysis_rows": 96715,
-      "coordinate_rows": 95897,
+      "source_rows": 100122,
+      "analysis_rows": 96719,
+      "coordinate_rows": 95900,
       "path": "points/2026/05-parking.parquet",
-      "bytes": 535518
+      "bytes": 535550
     },
     {
       "year": 2026,
@@ -707,11 +707,11 @@
       "month_name": "June",
       "violation_type": "Moving",
       "status": "ready",
-      "source_rows": 205833,
-      "analysis_rows": 205045,
-      "coordinate_rows": 203993,
+      "source_rows": 205835,
+      "analysis_rows": 205047,
+      "coordinate_rows": 203995,
       "path": "points/2026/06-moving.parquet",
-      "bytes": 774786
+      "bytes": 774788
     },
     {
       "year": 2026,
@@ -731,11 +731,11 @@
       "month_name": "July",
       "violation_type": "Moving",
       "status": "ready",
-      "source_rows": 212468,
-      "analysis_rows": 209856,
-      "coordinate_rows": 207628,
+      "source_rows": 212476,
+      "analysis_rows": 209864,
+      "coordinate_rows": 207635,
       "path": "points/2026/07-moving.parquet",
-      "bytes": 785932
+      "bytes": 786072
     },
     {
       "year": 2026,
@@ -743,11 +743,11 @@
       "month_name": "July",
       "violation_type": "Parking",
       "status": "ready",
-      "source_rows": 94961,
-      "analysis_rows": 92620,
-      "coordinate_rows": 91726,
+      "source_rows": 94963,
+      "analysis_rows": 92622,
+      "coordinate_rows": 91727,
       "path": "points/2026/07-parking.parquet",
-      "bytes": 516022
+      "bytes": 516061
     },
     {
       "year": 2026,
@@ -755,11 +755,11 @@
       "month_name": "August",
       "violation_type": "Moving",
       "status": "ready",
-      "source_rows": 230925,
-      "analysis_rows": 228175,
-      "coordinate_rows": 225403,
+      "source_rows": 230982,
+      "analysis_rows": 228232,
+      "coordinate_rows": 225449,
       "path": "points/2026/08-moving.parquet",
-      "bytes": 858358
+      "bytes": 859036
     },
     {
       "year": 2026,
@@ -767,11 +767,11 @@
       "month_name": "August",
       "violation_type": "Parking",
       "status": "ready",
-      "source_rows": 91803,
-      "analysis_rows": 89605,
-      "coordinate_rows": 88712,
+      "source_rows": 91832,
+      "analysis_rows": 89632,
+      "coordinate_rows": 88739,
       "path": "points/2026/08-parking.parquet",
-      "bytes": 490474
+      "bytes": 490696
     },
     {
       "year": 2026,
@@ -779,11 +779,11 @@
       "month_name": "September",
       "violation_type": "Moving",
       "status": "ready",
-      "source_rows": 150741,
-      "analysis_rows": 149023,
-      "coordinate_rows": 147159,
+      "source_rows": 246373,
+      "analysis_rows": 241799,
+      "coordinate_rows": 239208,
       "path": "points/2026/09-moving.parquet",
-      "bytes": 569512
+      "bytes": 898404
     },
     {
       "year": 2026,
@@ -791,11 +791,11 @@
       "month_name": "September",
       "violation_type": "Parking",
       "status": "ready",
-      "source_rows": 89078,
-      "analysis_rows": 87434,
-      "coordinate_rows": 86718,
+      "source_rows": 91359,
+      "analysis_rows": 89679,
+      "coordinate_rows": 88871,
       "path": "points/2026/09-parking.parquet",
-      "bytes": 485502
+      "bytes": 497277
     },
     {
       "year": 2026,
@@ -803,22 +803,23 @@
       "month_name": "October",
       "violation_type": "Moving",
       "status": "ready",
-      "source_rows": 1,
-      "analysis_rows": 1,
-      "coordinate_rows": 1,
+      "source_rows": 161199,
+      "analysis_rows": 157912,
+      "coordinate_rows": 155729,
       "path": "points/2026/10-moving.parquet",
-      "bytes": 8425
+      "bytes": 594971
     },
     {
       "year": 2026,
       "month": 10,
       "month_name": "October",
       "violation_type": "Parking",
-      "status": "empty",
-      "source_rows": 0,
-      "analysis_rows": 0,
-      "coordinate_rows": 0,
-      "path": null
+      "status": "ready",
+      "source_rows": 91548,
+      "analysis_rows": 89231,
+      "coordinate_rows": 88372,
+      "path": "points/2026/10-parking.parquet",
+      "bytes": 491493
     },
     {
       "year": 2026,
@@ -826,11 +827,11 @@
       "month_name": "November",
       "violation_type": "Moving",
       "status": "ready",
-      "source_rows": 2,
-      "analysis_rows": 0,
-      "coordinate_rows": 0,
+      "source_rows": 3,
+      "analysis_rows": 3,
+      "coordinate_rows": 3,
       "path": "points/2026/11-moving.parquet",
-      "bytes": 6449
+      "bytes": 8521
     },
     {
       "year": 2026,
@@ -850,21 +851,22 @@
       "violation_type": "Moving",
       "status": "ready",
       "source_rows": 8,
-      "analysis_rows": 0,
-      "coordinate_rows": 0,
+      "analysis_rows": 2,
+      "coordinate_rows": 1,
       "path": "points/2026/12-moving.parquet",
-      "bytes": 6449
+      "bytes": 8390
     },
     {
       "year": 2026,
       "month": 12,
       "month_name": "December",
       "violation_type": "Parking",
-      "status": "empty",
-      "source_rows": 0,
+      "status": "ready",
+      "source_rows": 1,
       "analysis_rows": 0,
       "coordinate_rows": 0,
-      "path": null
+      "path": "points/2026/12-parking.parquet",
+      "bytes": 6449
     }
   ]
 }
